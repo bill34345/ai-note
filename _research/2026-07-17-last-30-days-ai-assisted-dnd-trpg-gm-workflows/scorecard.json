@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "rubric": "general",
+  "subject": "last-30-days-ai-assisted-dnd-trpg-gm-workflows",
+  "dimensions": {
+    "relevance": {
+      "score": 0,
+      "weight": 20,
+      "rationale": "Not researched yet.",
+      "evidence_ids": []
+    },
+    "authority": {
+      "score": 0,
+      "weight": 20,
+      "rationale": "Not researched yet.",
+      "evidence_ids": []
+    },
+    "directness": {
+      "score": 0,
+      "weight": 20,
+      "rationale": "Not researched yet.",
+      "evidence_ids": []
+    },
+    "independent_support": {
+      "score": 0,
+      "weight": 15,
+      "rationale": "Not researched yet.",
+      "evidence_ids": []
+    },
+    "freshness": {
+      "score": 0,
+      "weight": 10,
+      "rationale": "Not researched yet.",
+      "evidence_ids": []
+    },
+    "reproducibility": {
+      "score": 0,
+      "weight": 15,
+      "rationale": "Not researched yet.",
+      "evidence_ids": []
+    }
+  },
+  "blockers": [],
+  "weighted_score": 0.0
+}

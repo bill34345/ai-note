@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "rubric": "general",
+  "subject": "DND TRPG GM AI workflows",
+  "dimensions": {
+    "relevance": {
+      "score": 4.5,
+      "weight": 20,
+      "rationale": "来源直接覆盖备团、记录、lore、一致性、剧情和 NPC，并包含指定 Reddit 社区与近期 YouTube。",
+      "evidence_ids": ["s1", "s2", "s3", "s4", "s6", "s13", "s16"]
+    },
+    "authority": {
+      "score": 2.5,
+      "weight": 20,
+      "rationale": "真人经验是其自身工作流的一手证据，但不是产品可靠性或官方 lore 准确率的权威测试；结构化记忆材料主要来自厂商。",
+      "evidence_ids": ["s1", "s2", "s10", "s11", "s12"]
+    },
+    "directness": {
+      "score": 4.0,
+      "weight": 20,
+      "rationale": "多个帖子给出具体步骤、失败和桌规，而不是只列工具；YouTube 只有元数据和部分自动转录，降低了整体直接性。",
+      "evidence_ids": ["s1", "s2", "s8", "s9", "s10", "s11"]
+    },
+    "independent_support": {
+      "score": 3.0,
+      "weight": 15,
+      "rationale": "记录、短备团、人工审核和同意边界在多个社区重复出现；官方 lore 与结构化 canon 的产品效果缺少独立基准。",
+      "evidence_ids": ["s1", "s2", "s6", "s8", "s10", "s11", "s12"]
+    },
+    "freshness": {
+      "score": 4.5,
+      "weight": 10,
+      "rationale": "核心 Reddit 和 YouTube 材料位于 2026-06-28 至 2026-07-28；两篇更早厂商材料仅作明确标注的背景。",
+      "evidence_ids": ["s1", "s2", "s3", "s4", "s6", "s13", "s16"]
+    },
+    "reproducibility": {
+      "score": 3.5,
+      "weight": 15,
+      "rationale": "所有采信来源均为公开 URL，Reddit 可页面级复核；YouTube 字幕、Agent Reach Reddit 路径和 X 低噪声检索不可完整复现。",
+      "evidence_ids": ["s1", "s2", "s6", "s11", "s12", "s13"]
+    }
+  },
+  "blockers": [
+    {
+      "id": "b1",
+      "severity": "medium",
+      "summary": "没有发现独立、近期、长战役级的官方 lore 准确率或连续性基准；因此不能推荐任何产品作为 canon 权威。",
+      "evidence_ids": ["s10", "s11", "s12", "s16"]
+    }
+  ],
+  "weighted_score": 3.62
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "rubric": "general",
+  "subject": "Mandarin TRPG session video to canon diff workflow",
+  "dimensions": {
+    "relevance": {
+      "score": 4.8,
+      "weight": 20,
+      "rationale": "证据和实现直接针对普通话录像、状态 diff、官方来源与下一次备团。",
+      "evidence_ids": ["s1", "s2", "s4", "s13"]
+    },
+    "authority": {
+      "score": 3.7,
+      "weight": 20,
+      "rationale": "工具能力来自官方文档，工作流来自真人社区；产品效果证据权威性较弱。",
+      "evidence_ids": ["s1", "s2", "s11", "s12", "s13"]
+    },
+    "directness": {
+      "score": 4.3,
+      "weight": 20,
+      "rationale": "多条帖子直接描述录音、转录、Obsidian 和会后整理，但没有完整的普通话 canon 闭环实测。",
+      "evidence_ids": ["s1", "s2", "s3", "s4"]
+    },
+    "independent_support": {
+      "score": 3.8,
+      "weight": 15,
+      "rationale": "核心边界获得多个独立社区用户支持；结构化 diff 细节仍部分依赖厂商材料。",
+      "evidence_ids": ["s1", "s2", "s3", "s6", "s17"]
+    },
+    "freshness": {
+      "score": 4.2,
+      "weight": 10,
+      "rationale": "主要 GM 经验都在严格 30 天窗口内；工具文档和同意失败案例明确标为窗口外背景。",
+      "evidence_ids": ["s1", "s2", "s3", "s4", "s5", "s6", "s7", "s8"]
+    },
+    "reproducibility": {
+      "score": 4.2,
+      "weight": 15,
+      "rationale": "已交付并机械验证 Windows 脚本、schema、模板和渲染器；真实会话验收仍被输入缺失阻塞。",
+      "evidence_ids": ["s11", "s12", "s13"]
+    }
+  },
+  "blockers": [
+    {
+      "id": "b1",
+      "severity": "high",
+      "summary": "第一次会视频未在本机常见目录和现有战役资料库中找到，无法执行 15 分钟准确率与完整会话审核耗时测试。",
+      "evidence_ids": ["s1", "s2", "s13"]
+    },
+    {
+      "id": "b2",
+      "severity": "medium",
+      "summary": "WhisperX 说话人聚类需要 Hugging Face token 和模型协议，当前未配置。",
+      "evidence_ids": ["s2", "s12"]
+    }
+  ],
+  "weighted_score": 4.18
+}

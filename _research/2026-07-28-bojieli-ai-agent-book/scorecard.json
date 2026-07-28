@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "rubric": "github",
+  "subject": "bojieli-ai-agent-book",
+  "dimensions": {
+    "relevance": {
+      "score": 5,
+      "weight": 15,
+      "rationale": "Direct match for systematic AI Agent study, from architecture through evaluation, evolution, multimodal interaction, and collaboration.",
+      "evidence_ids": ["s2", "s3", "s4"]
+    },
+    "usability": {
+      "score": 4,
+      "weight": 15,
+      "rationale": "Chinese source, online/PDF/EPUB formats, explicit learning paths, and chapter-aligned labs are strong; prerequisites, fragmented dependencies, external repositories, and a current native-Windows bug reduce uniform usability.",
+      "evidence_ids": ["s2", "s3", "s7", "s8", "s10"]
+    },
+    "maturity": {
+      "score": 3.5,
+      "weight": 10,
+      "rationale": "The book and experiment corpus are substantial and version-tagged, but the public release channel is rolling and active editorial and platform issues remain.",
+      "evidence_ids": ["s1", "s7", "s9", "s11"]
+    },
+    "maintenance": {
+      "score": 4.5,
+      "weight": 10,
+      "rationale": "Very recent commits, multiple contributors, and rapid closure of sampled issues show strong current maintenance.",
+      "evidence_ids": ["s5", "s6"]
+    },
+    "evidence": {
+      "score": 3.5,
+      "weight": 15,
+      "rationale": "Primary sources are unusually rich and inspectable, and one offline lab was executed; independent technical audits and broad live experiment coverage are weak.",
+      "evidence_ids": ["s1", "s4", "s10", "s12"]
+    },
+    "security_privacy": {
+      "score": 3,
+      "weight": 15,
+      "rationale": "Reading is low risk and the book discusses safety, but labs span credentials, network calls, shell execution, browsers, messaging, and containers. No repository-wide security verification was performed.",
+      "evidence_ids": ["s2", "s7", "s8", "s10"]
+    },
+    "cost_dependencies": {
+      "score": 3,
+      "weight": 5,
+      "rationale": "The text is free and many labs are offline, but model API fees, 19 external repositories, many isolated manifests, heavy training dependencies, and specialized hardware affect advanced practice.",
+      "evidence_ids": ["s2", "s8", "s10"]
+    },
+    "reversibility": {
+      "score": 4.5,
+      "weight": 5,
+      "rationale": "The Apache-2.0 source can be read or cloned without lock-in, and experiments are mostly isolated by directory; external services and credentials should still be scoped per lab.",
+      "evidence_ids": ["s1", "s2", "s8"]
+    },
+    "knowledge_durability": {
+      "score": 4.5,
+      "weight": 10,
+      "rationale": "The recurring system principles, learning sequence, and evaluation-first method are durable enough for the wiki, while model/provider-specific details should remain source-linked and dated.",
+      "evidence_ids": ["s3", "s4", "s6", "s9"]
+    }
+  },
+  "blockers": [
+    {
+      "id": "b1",
+      "severity": "medium",
+      "summary": "Broad operational adoption is not verified: only one deterministic experiment was run, and dependency/platform behavior differs across dozens of labs.",
+      "evidence_ids": ["s7", "s8", "s10"]
+    }
+  ],
+  "weighted_score": 3.95
+}

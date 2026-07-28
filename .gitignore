@@ -26,3 +26,4 @@ _research/**/raw/
 _research/**/downloads/
 _research/**/cache/
 _research/**/temp/
+.last30days-raw/
