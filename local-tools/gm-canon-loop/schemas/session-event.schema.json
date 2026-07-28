@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.invalid/gm-canon-loop/session-event.schema.json",
+  "title": "session_event",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "event_id",
+    "session_id",
+    "ts_start",
+    "ts_end",
+    "participants",
+    "event_type",
+    "summary",
+    "state_changes",
+    "confidence",
+    "evidence_refs",
+    "visibility"
+  ],
+  "properties": {
+    "event_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "session_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "ts_start": {
+      "type": "string",
+      "pattern": "^\\d{2,}:\\d{2}:\\d{2}(\\.\\d{3})?$"
+    },
+    "ts_end": {
+      "type": "string",
+      "pattern": "^\\d{2,}:\\d{2}:\\d{2}(\\.\\d{3})?$"
+    },
+    "participants": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "event_type": {
+      "enum": [
+        "decision",
+        "discovery",
+        "relationship",
+        "location",
+        "quest",
+        "item",
+        "combat_outcome",
+        "status",
+        "gm_override",
+        "open_thread",
+        "other"
+      ]
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "state_changes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["entity", "field", "new_value"],
+        "properties": {
+          "entity": {
+            "type": "string",
+            "minLength": 1
+          },
+          "field": {
+            "type": "string",
+            "minLength": 1
+          },
+          "old_value": {},
+          "new_value": {}
+        }
+      }
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "evidence_refs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "visibility": {
+      "enum": ["gm_private", "player_safe"]
+    },
+    "review_notes": {
+      "type": ["string", "null"]
+    }
+  }
+}

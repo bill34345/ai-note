@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.invalid/gm-canon-loop/official-source.schema.json",
+  "title": "official_source",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "source_id",
+    "source_kind",
+    "title",
+    "edition",
+    "locator",
+    "verification_status"
+  ],
+  "properties": {
+    "source_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_kind": {
+      "enum": ["official_book", "official_web", "gm_override", "third_party"]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "edition": {
+      "type": "string",
+      "minLength": 1
+    },
+    "locator": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "printed_page": {
+          "type": ["integer", "null"],
+          "minimum": 1
+        },
+        "pdf_page": {
+          "type": ["integer", "null"],
+          "minimum": 1
+        },
+        "url": {
+          "type": ["string", "null"],
+          "format": "uri"
+        },
+        "section": {
+          "type": ["string", "null"]
+        }
+      },
+      "anyOf": [
+        {
+          "required": ["printed_page"]
+        },
+        {
+          "required": ["pdf_page"]
+        },
+        {
+          "required": ["url"]
+        },
+        {
+          "required": ["section"]
+        }
+      ]
+    },
+    "claim_summary": {
+      "type": ["string", "null"]
+    },
+    "verification_status": {
+      "enum": ["verified", "unknown", "superseded"]
+    },
+    "notes": {
+      "type": ["string", "null"]
+    }
+  }
+}

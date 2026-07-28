@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.invalid/gm-canon-loop/canon-diff.schema.json",
+  "title": "canon_diff",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "diff_id",
+    "entity_type",
+    "entity_id",
+    "field",
+    "old_value",
+    "new_value",
+    "evidence_event_ids",
+    "official_relation",
+    "official_source_ids",
+    "review_status",
+    "visibility"
+  ],
+  "properties": {
+    "diff_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "entity_type": {
+      "enum": ["pc", "npc", "faction", "location", "quest", "item", "world", "relationship"]
+    },
+    "entity_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "field": {
+      "type": "string",
+      "minLength": 1
+    },
+    "old_value": {},
+    "new_value": {},
+    "evidence_event_ids": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "official_relation": {
+      "enum": ["matches", "diverges", "extends", "not_applicable", "unknown"]
+    },
+    "official_source_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "review_status": {
+      "enum": ["pending", "approved", "rejected"]
+    },
+    "reviewed_by": {
+      "type": ["string", "null"]
+    },
+    "reviewed_at": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "visibility": {
+      "enum": ["gm_private", "player_safe"]
+    },
+    "notes": {
+      "type": ["string", "null"]
+    }
+  }
+}
