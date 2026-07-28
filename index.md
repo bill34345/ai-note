@@ -4,7 +4,31 @@ title: Wiki Index
 
 # Wiki Index
 
-*本索引由 LLM Wiki 工作流维护。最后更新：2026-07-16T14:47:14+08:00*
+*本索引由 LLM Wiki 工作流维护。最后更新：2026-07-28T10:38:00+08:00*
+
+## Pending Review
+
+以下页面已由用户批准研究晋升，但仍位于 `_staging/`，等待人工审阅和 `/wiki-stage-commit`：
+
+### AI Agent Book concepts
+
+- [[_staging/concepts/Agent-系统三要素与-Harness]] — 四层故障定位、Harness 职责、自主性边界和系统体检。 ( #ai-agent #architecture #harness)
+- [[_staging/concepts/上下文工程]] — 五层上下文、KV Cache、可恢复压缩、Skill/工具/记忆边界。 ( #ai-agent #context-engineering)
+- [[_staging/concepts/Agent-用户记忆与知识库]] — 写入门、混合检索、双层记忆、权限与反向召回测试。 ( #ai-agent #memory #rag)
+- [[_staging/concepts/Agent-工具与异步架构]] — 工具契约、MCP 信任边界、主动发现和可取消状态机。 ( #ai-agent #tools #mcp)
+- [[_staging/concepts/Coding-Agent-与代码元能力]] — 六类代码元能力、软件工程 Harness、独立测试与安全边界。 ( #ai-agent #coding-agent)
+- [[_staging/concepts/Agent-评估闭环]] — 环境真值、三层轨迹判断、能力—成本曲线和 Judge 边界。 ( #ai-agent #evaluation)
+- [[_staging/concepts/模型后训练与-Agent-持续进化]] — 四种更新载体、可信信号、离线回归、灰度与回滚。 ( #ai-agent #continual-learning)
+- [[_staging/concepts/多模态-Agent-与实时交互]] — 语音三形态、流式状态、GUI/机器人验证与取消传播。 ( #ai-agent #multimodal)
+- [[_staging/concepts/多-Agent-协作设计]] — 上下文与拓扑、价值测试、数据/控制平面和生命周期。 ( #ai-agent #multi-agent)
+
+### AI Agent Book entity, source, and learning route
+
+- [[_staging/entities/AI-Agent-Book]] — 项目、作者、许可证、锚定版本、维护状态与验证边界。 ( #ai-agent #book)
+- [[_staging/references/深入理解-AI-Agent-设计原理与工程实践]] — 自包含书籍来源页：背景、主张、十章逐章导读、依赖和阅读进度。 ( #ai-agent #github #book)
+- [[_staging/skills/AI-Agent-Book-学习路线]] — 以八周问题、离线练习、安全门和综合作业推进学习。 ( #ai-agent #learning)
+
+另有 [[_staging/skills/Codex学习工作流.patch|Codex 学习工作流补丁]]，用于把本次案例接回现有核心工作流。
 
 ## Concepts
 
