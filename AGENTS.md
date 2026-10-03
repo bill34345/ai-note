@@ -1,5 +1,11 @@
 # AI-wiki repository instructions
 
+## Cross-project coordination
+
+- Use this workspace to triage requests whose project ownership is unclear and to coordinate authorized cross-project work. For project dispatch, overlapping ownership, or returned results, read [.agents/workflows/cross-project-coordination.md](.agents/workflows/cross-project-coordination.md).
+- Keep engineering changes with one owner in the relevant project. Reuse an existing owner when appropriate; create a project chat when the user has authorized dispatch and the work needs its own owner.
+- Keep private task routing and receipts outside this public repository. Project state and evidence remain authoritative in the owning project; coordination records point to them.
+
 ## Research Desk
 
 - For requests to research, search, compare, score, verify, or recommend AI-related projects, products, papers, claims, or trends, use the repository skill `$ai-research`.
